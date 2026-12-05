@@ -461,7 +461,7 @@ Example response from the API reference, abridged — real values depend on the 
 | `Item:SXRlbToxMjg2NjY=.gtin` | string |  |
 | `Item:SXRlbToxMjg2NjY=.isRx` | boolean |  |
 | `Item:SXRlbToxMjg2NjY=.name` | string |  |
-| `Item:SXRlbToxMjg2NjY=.uses` | object |  |
+| `Item:SXRlbToxMjg2NjY=.uses` | null |  |
 | `Item:SXRlbToxMjg2NjY=.isNew` | boolean |  |
 | `Item:SXRlbToxMjg2NjY=.images[]` | object[] |  |
 | `Item:SXRlbToxMjg2NjY=.videos[]` | object[] |  |
@@ -470,7 +470,7 @@ Example response from the API reference, abridged — real values depend on the 
 | `Item:SXRlbToxMjg2NjY=.inStock` | boolean |  |
 | `Item:SXRlbToxMjg2NjY=.isFresh` | boolean |  |
 | `Item:SXRlbToxMjg2NjY=.product` | object |  |
-| `Item:SXRlbToxMjg2NjY=.cautions` | object |  |
+| `Item:SXRlbToxMjg2NjY=.cautions` | null |  |
 | `Item:SXRlbToxMjg2NjY=.isBundle` | boolean |  |
 | `Item:SXRlbToxMjg2NjY=.isFrozen` | boolean |  |
 | `Item:SXRlbToxMjg2NjY=.mapPrice` | string |  |
@@ -479,7 +479,7 @@ Example response from the API reference, abridged — real values depend on the 
 | `Item:SXRlbToxMjg2NjY=.isVetDiet` | boolean |  |
 | `Item:SXRlbToxMjg2NjY=.onSpecial` | boolean |  |
 | `Item:SXRlbToxMjg2NjY=.__typename` | string |  |
-| `Item:SXRlbToxMjg2NjY=.dimensions` | object |  |
+| `Item:SXRlbToxMjg2NjY=.dimensions` | null |  |
 | `Item:SXRlbToxMjg2NjY=.infoGroups[]` | object[] |  |
 
 ## Chewy Search API
@@ -639,7 +639,7 @@ Example response from the API reference, abridged — real values depend on the 
 | `results[].offer_price` | string |  |
 | `results[].part_number` | string |  |
 | `results[].ad_placement` | integer |  |
-| `results[].bundle_title` | object |  |
+| `results[].bundle_title` | null |  |
 | `results[].is_gift_card` | boolean |  |
 | `results[].is_live_feed` | boolean |  |
 | `results[].is_smart_pak` | boolean |  |
