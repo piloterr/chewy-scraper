@@ -15,8 +15,8 @@ Use it for price monitoring, assortment tracking, competitor analysis, product r
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [Chewy Product API](#chewy-product-api) | `/v2/chewy/product` | 3 | Read one Chewy product by URL or numeric id. The default mode is expert and returns the historical product cache. simple returns one snake_case product. |
-| [Chewy Search API](#chewy-search-api) | `/v2/chewy/search` | 3 | Search Chewy by keyword or listing URL. The default mode is expert and returns the historical listing objects. simple returns short snake_case cards. |
+| [Chewy Product API](#chewy-product-api) | `/v2/chewy/product` | 300 | Read one Chewy product by URL or numeric id. The default mode is expert and returns the historical product cache. simple returns one snake_case product. |
+| [Chewy Search API](#chewy-search-api) | `/v2/chewy/search` | 300 | Search Chewy by keyword or listing URL. The default mode is expert and returns the historical listing objects. simple returns short snake_case cards. |
 
 ## Table of contents
 
@@ -49,7 +49,7 @@ pip install requests        # Python
 
 Read one Chewy product by URL or numeric id. The default mode is expert and returns the historical product cache. simple returns one snake_case product.
 
-`GET | POST https://api.piloterr.com/v2/chewy/product` · **3 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/chewy/product` · **300 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -486,7 +486,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 Search Chewy by keyword or listing URL. The default mode is expert and returns the historical listing objects. simple returns short snake_case cards.
 
-`GET | POST https://api.piloterr.com/v2/chewy/search` · **3 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/chewy/search` · **300 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -688,7 +688,7 @@ No. Piloterr handles rendering, proxy rotation and retries on its side. You only
 
 ### How much does a request cost?
 
-Credits per call: `/v2/chewy/product` **3**, `/v2/chewy/search` **3**. See the [Piloterr website](https://www.piloterr.com) for plans.
+Credits per call: `/v2/chewy/product` **300**, `/v2/chewy/search` **300**. See the [Piloterr website](https://www.piloterr.com) for plans.
 
 ### What data does the Chewy API return?
 
